@@ -1,0 +1,29 @@
+{
+  "title": "Advanced AI Concepts",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the primary purpose of chunking in a RAG system?",
+      "options": [
+        "A) To make the API response faster",
+        "B) To prevent the context window from overflowing and preserve dense semantic meaning per vector",
+        "C) To bypass rate limits",
+        "D) To decrease the vector dimensionality"
+      ],
+      "correct": "B",
+      "explanation": "If a chunk is too large, the resulting vector averages out too many concepts, diluting the embedding's semantic accuracy. Chunking ensures vectors remain tightly focused on specific meanings."
+    },
+    {
+      "id": 2,
+      "text": "In LangChain, what distinguishes an Agent from a standard Chain?",
+      "options": [
+        "A) An Agent uses an LLM as a reasoning engine to dynamically choose which actions to take",
+        "B) Agents are strictly for Python, Chains are for JavaScript",
+        "C) Agents do not require API keys",
+        "D) Agents cannot interact with Vector Databases"
+      ],
+      "correct": "A",
+      "explanation": "Standard chains execute a hardcoded sequence of steps. Agents use the LLM to decide the sequence of steps and tools dynamically based on the user's input."
+    }
+  ]
+}
