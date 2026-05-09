@@ -1,0 +1,26 @@
+# Weekly Roadmap: The Path to AI Engineer
+
+- **Week 1**: Introduction to Computer Science and Python syntax.
+- **Week 2**: Control flow, functions, and standard libraries.
+- **Week 3**: Introduction to Data Structures (Arrays, Strings).
+- **Week 4**: Mastering Hash Maps and Two-Pointer techniques.
+- **Week 5**: Deep dive into Linked Lists and Recursion.
+- **Week 6**: Trees and Binary Search Trees.
+- **Week 7**: Graph traversals (BFS, DFS).
+- **Week 8**: Dynamic Programming fundamentals.
+- **Week 9**: Web basics: HTTP, DNS, IP, and REST.
+- **Week 10**: Building APIs with Express and Node.js.
+- **Week 11**: SQL Mastery: PostgreSQL architecture.
+- **Week 12**: Advanced Backend: Authentication (JWT/OAuth) and Middleware.
+- **Week 13**: Caching strategies with Redis.
+- **Week 14**: Transition to Python APIs with FastAPI.
+- **Week 15**: Introduction to AI: What are LLMs?
+- **Week 16**: Prompt Engineering and OpenAI API integration.
+- **Week 17**: Vector Embeddings and Semantic Search.
+- **Week 18**: Retrieval-Augmented Generation (RAG) implementation.
+- **Week 19**: AI Agents and Tool Calling with LangChain.
+- **Week 20**: Deploying models and containerization (Docker).
+- **Week 21**: Intro to System Design (Scaling from 0 to 1 Million Users).
+- **Week 22**: Architecting distributed systems (Load Balancers, Queues).
+- **Week 23**: Final Capstone Project: Full-stack RAG platform.
+- **Week 24**: Interview Preparation and Resume Review.
